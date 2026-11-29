@@ -122,6 +122,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{{outline:3px solid var(
 .top{{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 48px;align-items:center;padding-block:18px 40px}}
 .ph{{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--c);display:flex;align-items:flex-end;padding:24px}}
 .ph img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
+.ph{{margin:0}}
+.ph figcaption{{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:3px 8px;border-radius:3px}}
 .ph .ini{{font-family:Anton,Impact,sans-serif;font-size:clamp(48px,7vw,96px);line-height:.95;color:#fff;text-wrap:balance}}
 .tag{{display:inline-block;background:var(--c);color:#fff;font-size:14px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}}
 h1{{font-size:clamp(42px,6vw,72px)}}
@@ -245,7 +247,7 @@ def main():
             url=url, ogimg=SITE + (bild or "/og.png"), ld=jsonld(r, bild), fonts=fonts, rccss=rccss,
             farbe=r["farbe"], art=E(r["art"]), hook=E(r["hook"]), personen=r["personen"],
             zeit=E(r["zeit"]), level=E(r["level"]), tipp=E(r["tipp"]), warn=warn,
-            phdiv=f'<div class="ph"><img src="{bild}" alt="{E(r["name"])}" width="1600" height="1200"></div>' if bild else "",
+            phdiv=f'<figure class="ph"><img src="{bild}" alt="{E(r["name"])}" width="1600" height="1200"><figcaption>KI-Bild. Echtes Wild.</figcaption></figure>' if bild else "",
             nf="" if bild else " nf",
             zutaten="".join(f'<li><label><input type="checkbox"><span>{E(z)}</span></label></li>' for z in r["zutaten"]),
             schritte="".join(f"<li><p>{E(s)}</p></li>" for s in r["schritte"]),

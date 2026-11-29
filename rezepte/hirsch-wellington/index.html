@@ -13,9 +13,9 @@
 <meta property="og:title" content="Hirsch-Wellington">
 <meta property="og:description" content="Karpfen? Truthahn? Heuer kommt der Hirsch im Mantel. Wildrezept für 4 Personen, 1,5 Std.">
 <meta property="og:url" content="https://waldstattstall.at/rezepte/hirsch-wellington/">
-<meta property="og:image" content="https://waldstattstall.at/og.png">
+<meta property="og:image" content="https://waldstattstall.at/bilder/rezepte/hirsch-wellington.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Recipe", "name": "Hirsch-Wellington", "description": "Karpfen? Truthahn? Heuer kommt der Hirsch im Mantel.", "image": ["https://waldstattstall.at/og.png"], "author": {"@type": "Organization", "name": "Wald statt Stall"}, "recipeYield": "4 Portionen", "totalTime": "PT1H30M", "recipeCategory": "Hauptgericht", "recipeCuisine": "Österreichisch", "keywords": "Wild, Wildbret, Hirsch, regional", "recipeIngredient": ["800 g Hirschrücken, ausgelöst und pariert", "1 Rolle Blätterteig (ca. 275 g, Kühlregal)", "400 g Champignons, 2 Schalotten, Thymian", "8 Scheiben Rohschinken", "1 Ei zum Bestreichen", "Salz, Pfeffer, Öl, 1 EL Butter"], "recipeInstructions": [{"@type": "HowToStep", "text": "Rücken salzen, pfeffern, rundum 2 Minuten scharf anbraten, auskühlen lassen."}, {"@type": "HowToStep", "text": "Pilze und Schalotten sehr fein hacken, mit Butter und Thymian trocken braten, bis keine Flüssigkeit mehr da ist, auskühlen."}, {"@type": "HowToStep", "text": "Schinken überlappend auf Frischhaltefolie legen, Pilzmasse drauf, Fleisch einrollen, 20 Minuten kalt stellen. Dann in Blätterteig wickeln, mit Ei bestreichen."}, {"@type": "HowToStep", "text": "Bei 200 °C ca. 25 Minuten backen, bis die Kerntemperatur 54–56 °C erreicht. 10 Minuten rasten lassen, dann aufschneiden."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Recipe", "name": "Hirsch-Wellington", "description": "Karpfen? Truthahn? Heuer kommt der Hirsch im Mantel.", "image": ["https://waldstattstall.at/bilder/rezepte/hirsch-wellington.jpg"], "author": {"@type": "Organization", "name": "Wald statt Stall"}, "recipeYield": "4 Portionen", "totalTime": "PT1H30M", "recipeCategory": "Hauptgericht", "recipeCuisine": "Österreichisch", "keywords": "Wild, Wildbret, Hirsch, regional", "recipeIngredient": ["800 g Hirschrücken, ausgelöst und pariert", "1 Rolle Blätterteig (ca. 275 g, Kühlregal)", "400 g Champignons, 2 Schalotten, Thymian", "8 Scheiben Rohschinken", "1 Ei zum Bestreichen", "Salz, Pfeffer, Öl, 1 EL Butter"], "recipeInstructions": [{"@type": "HowToStep", "text": "Rücken salzen, pfeffern, rundum 2 Minuten scharf anbraten, auskühlen lassen."}, {"@type": "HowToStep", "text": "Pilze und Schalotten sehr fein hacken, mit Butter und Thymian trocken braten, bis keine Flüssigkeit mehr da ist, auskühlen."}, {"@type": "HowToStep", "text": "Schinken überlappend auf Frischhaltefolie legen, Pilzmasse drauf, Fleisch einrollen, 20 Minuten kalt stellen. Dann in Blätterteig wickeln, mit Ei bestreichen."}, {"@type": "HowToStep", "text": "Bei 200 °C ca. 25 Minuten backen, bis die Kerntemperatur 54–56 °C erreicht. 10 Minuten rasten lassen, dann aufschneiden."}]}</script>
 <style>
 /* VOICE wie die Startseite: frech, klar, Kochbuch zum Mitlesen am Herd
    IDEA Rezeptkarte vom Fleischhauer: Farbfeld der Wildart, Zutatenzettel zum Abhaken
@@ -54,6 +54,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 48px;align-items:center;padding-block:18px 40px}
 .ph{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--c);display:flex;align-items:flex-end;padding:24px}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph{margin:0}
+.ph figcaption{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:3px 8px;border-radius:3px}
 .ph .ini{font-family:Anton,Impact,sans-serif;font-size:clamp(48px,7vw,96px);line-height:.95;color:#fff;text-wrap:balance}
 .tag{display:inline-block;background:var(--c);color:#fff;font-size:14px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
 h1{font-size:clamp(42px,6vw,72px)}
@@ -95,6 +97,7 @@ h2{font-size:32px;margin-bottom:14px}
 .rc .ph{aspect-ratio:4/3;overflow:hidden;background:var(--c)}
 .rc .ph img{width:100%;height:100%;object-fit:cover;display:block}
 .rc .lab{background:var(--c);color:#fff;padding:18px 20px 16px}
+.rc:not(:has(.ph)) .lab{flex:1;display:flex;flex-direction:column;justify-content:flex-end}
 .rc .lab small{display:block;font-weight:700;opacity:.9;margin-bottom:4px;font-size:13px}
 .rc .lab h3{font-size:30px}
 .rc .lab p{margin:8px 0 0;font-size:15px;color:#fff;opacity:.92}
@@ -123,10 +126,10 @@ footer a{color:#b8c7be}
 </div></nav>
 
 <main style="--c:#6b1d2a">
-  <header class="hd nf">
+  <header class="hd">
   <div class="w crumb"><a href="/#rezepte">Alle Rezepte</a> › Hirsch</div>
   <div class="w top">
-    
+    <figure class="ph"><img src="/bilder/rezepte/hirsch-wellington.jpg" alt="Hirsch-Wellington" width="1600" height="1200"><figcaption>KI-Bild. Echtes Wild.</figcaption></figure>
     <div>
       <span class="tag">Hirsch</span>
       <h1>Hirsch-Wellington</h1>
@@ -160,10 +163,10 @@ footer a{color:#b8c7be}
       <div class="lab"><small>Hirsch</small><h3>Hirsch-Chili</h3><p>Chili con Carne war gestern. Ab heute: con Hirsch.</p></div>
       <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>60 Min</b></span><span class="go">Zum Rezept →</span></div>
     </a><a class="rc" href="/rezepte/reh-burger/" data-art="Reh" style="--c:#c2410c">
-      <div class="lab"><small>Reh</small><h3>Reh-Burger</h3><p>Rindfleisch-Burger? Schmeckt neben dem hier nach Karton.</p></div>
+      <div class="ph"><img src="/bilder/rezepte/reh-burger.jpg" alt="Reh-Burger" loading="lazy" width="1600" height="1200"></div><div class="lab"><small>Reh</small><h3>Reh-Burger</h3><p>Rindfleisch-Burger? Schmeckt neben dem hier nach Karton.</p></div>
       <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>30 Min</b></span><span class="go">Zum Rezept →</span></div>
     </a><a class="rc" href="/rezepte/wildschwein-tacos/" data-art="Wildschwein" style="--c:#0e2a1e">
-      <div class="lab"><small>Wildschwein</small><h3>Wildschwein-Tacos</h3><p>Pulled Pork kann jeder. Pulled Wildsau ist Oberliga.</p></div>
+      <div class="ph"><img src="/bilder/rezepte/wildschwein-tacos.jpg" alt="Wildschwein-Tacos" loading="lazy" width="1600" height="1200"></div><div class="lab"><small>Wildschwein</small><h3>Wildschwein-Tacos</h3><p>Pulled Pork kann jeder. Pulled Wildsau ist Oberliga.</p></div>
       <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>3 Std</b></span><span class="go">Zum Rezept →</span></div>
     </a></div>
 </div></section>
