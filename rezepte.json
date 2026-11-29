@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "hirsch-chili",
+    "art": "Hirsch",
+    "farbe": "#8c1c24",
+    "name": "Hirsch-Chili",
+    "hook": "Chili con Carne war gestern. Ab heute: con Hirsch.",
+    "zeit": "60 Min",
+    "level": "Einfach",
+    "personen": 4,
+    "zutaten": [
+      "600 g Hirschfaschiertes",
+      "2 Zwiebeln, 3 Knoblauchzehen",
+      "800 g gehackte Paradeiser (Dose)",
+      "1 Dose Kidneybohnen, 1 Dose Mais",
+      "2 TL Kreuzkümmel, 1–2 TL Chiliflocken",
+      "1 Rippe Zartbitterschokolade"
+    ],
+    "schritte": [
+      "Faschiertes in Öl scharf anbraten, bis es komplett durch und krümelig ist.",
+      "Zwiebeln und Knoblauch dazu, Gewürze kurz mitrösten.",
+      "Paradeiser, Bohnen und Mais rein, 40 Minuten leise köcheln.",
+      "Schokolade einrühren, salzen, mit Sauerrahm und Brot servieren."
+    ],
+    "tipp": "Die Schokolade macht das Chili rund. Schmeckt man nicht, merkt man aber.",
+    "dauer_iso": "PT60M"
+  },
+  {
+    "slug": "reh-burger",
+    "art": "Reh",
+    "farbe": "#c2410c",
+    "name": "Reh-Burger",
+    "hook": "Rindfleisch-Burger? Schmeckt neben dem hier nach Karton.",
+    "zeit": "30 Min",
+    "level": "Einfach",
+    "personen": 4,
+    "zutaten": [
+      "600 g Rehfaschiertes",
+      "4 Brioche-Buns",
+      "4 Scheiben Bergkäse",
+      "4 EL Mayo + 2 EL Preiselbeeren",
+      "1 rote Zwiebel",
+      "1 Handvoll Rucola"
+    ],
+    "schritte": [
+      "Faschiertes salzen, pfeffern, zu 4 flachen Laibchen formen.",
+      "In der Pfanne pro Seite 4–5 Minuten braten, bis sie durch sind (Kern 70 °C). Käse am Schluss drauflegen.",
+      "Buns anrösten, Mayo mit Preiselbeeren verrühren.",
+      "Bun, Preiselbeer-Mayo, Rucola, Patty, Zwiebelringe. Fertig."
+    ],
+    "tipp": "Reh ist sehr mager. Ein Löffel kalte Butter im Faschierten hält die Patties saftig.",
+    "dauer_iso": "PT30M"
+  },
+  {
+    "slug": "wildschwein-tacos",
+    "art": "Wildschwein",
+    "farbe": "#0e2a1e",
+    "name": "Wildschwein-Tacos",
+    "hook": "Pulled Pork kann jeder. Pulled Wildsau ist Oberliga.",
+    "zeit": "3 Std",
+    "level": "Mittel",
+    "personen": 4,
+    "zutaten": [
+      "1 kg Wildschweinschulter (trichinenuntersucht)",
+      "8 kleine Tortillas",
+      "2 EL Chipotle-Paste oder Paprikapulver geräuchert",
+      "¼ Rotkraut, fein gehobelt",
+      "2 Limetten",
+      "1 Becher Sauerrahm"
+    ],
+    "schritte": [
+      "Schulter mit Chipotle, Salz und etwas Öl einreiben.",
+      "Mit 200 ml Wasser zugedeckt bei 150 °C ca. 3 Stunden schmoren, bis sie zerfällt.",
+      "Fleisch mit zwei Gabeln zerzupfen, mit Bratensaft und Limettensaft mischen.",
+      "Tortillas anwärmen, mit Fleisch, Rotkraut und Sauerrahm füllen."
+    ],
+    "tipp": "Schmort lieber am Vortag. Aufgewärmt wird's noch besser.",
+    "dauer_iso": "PT3H"
+  },
+  {
+    "slug": "wild-ragu-pappardelle",
+    "art": "Hirsch",
+    "farbe": "#5b2a1a",
+    "name": "Wild-Ragù Pappardelle",
+    "hook": "Bolognese-Fans, haltet euch fest.",
+    "zeit": "2,5 Std",
+    "level": "Mittel",
+    "personen": 4,
+    "zutaten": [
+      "800 g Hirsch- oder Rehschulter, gewürfelt",
+      "500 g Pappardelle",
+      "1 Bund Suppengrün, fein gewürfelt",
+      "2 EL Paradeisermark",
+      "250 ml Rotwein",
+      "Parmesan zum Drüberreiben"
+    ],
+    "schritte": [
+      "Fleisch portionsweise scharf anbraten, rausnehmen.",
+      "Suppengrün anrösten, Paradeisermark mitrösten, mit Rotwein ablöschen.",
+      "Fleisch zurück, mit Wasser bedecken, 2 Stunden schmoren, dann zerzupfen.",
+      "Pappardelle bissfest kochen, mit Ragù mischen, Parmesan drauf."
+    ],
+    "tipp": "Ein Zweig Rosmarin und zwei Wacholderbeeren beim Schmoren machen's waldig, ohne nach Omas Braten zu schmecken.",
+    "dauer_iso": "PT2H30M"
+  },
+  {
+    "slug": "reh-bowl",
+    "art": "Reh",
+    "farbe": "#a1520f",
+    "name": "Reh-Bowl mit Kren-Joghurt",
+    "hook": "Bowls sind langweilig? Nicht mit rosa Rehrücken.",
+    "zeit": "35 Min",
+    "level": "Einfach",
+    "personen": 4,
+    "zutaten": [
+      "500 g Rehrücken oder Keulensteaks",
+      "250 g Rollgerste oder Quinoa",
+      "½ Hokkaido-Kürbis, gewürfelt",
+      "¼ Rotkraut, fein gehobelt",
+      "200 g Joghurt + 2 TL Kren",
+      "2 EL Kürbiskerne"
+    ],
+    "schritte": [
+      "Kürbis mit Öl und Salz bei 200 °C 20 Minuten rösten, Gerste kochen.",
+      "Fleisch salzen, pro Seite 2–3 Minuten scharf anbraten, 5 Minuten rasten lassen.",
+      "Joghurt mit Kren und Salz verrühren.",
+      "Alles in Schüsseln anrichten, Fleisch aufschneiden, Kerne drüber."
+    ],
+    "tipp": "Ganze Stücke vom Reh dürfen rosa bleiben. Nur Faschiertes muss durch.",
+    "dauer_iso": "PT35M"
+  },
+  {
+    "slug": "wildsau-cevapcici",
+    "art": "Wildschwein",
+    "farbe": "#3d4f1c",
+    "name": "Wildsau-Ćevapčići",
+    "hook": "Balkan-Grill meets Weinviertler Wald.",
+    "zeit": "40 Min",
+    "level": "Einfach",
+    "personen": 4,
+    "zutaten": [
+      "600 g Wildschweinfaschiertes (trichinenuntersucht)",
+      "2 Knoblauchzehen, gepresst",
+      "1 TL Paprikapulver, ½ TL Natron",
+      "1 Glas Ajvar",
+      "1 Zwiebel, fein gehackt",
+      "4 Fladenbrote"
+    ],
+    "schritte": [
+      "Faschiertes mit Knoblauch, Paprika, Natron und Salz gut verkneten, 20 Minuten kühlen.",
+      "Fingerdicke Röllchen formen.",
+      "Auf Grill oder Pfanne rundum braten, bis sie ganz durch sind (Kern 70 °C).",
+      "In Fladenbrot mit Ajvar und roher Zwiebel servieren."
+    ],
+    "tipp": "Das Natron macht die Röllchen locker und saftig. Nicht weglassen.",
+    "dauer_iso": "PT40M"
+  },
+  {
+    "slug": "hirsch-wellington",
+    "art": "Hirsch",
+    "farbe": "#6b1d2a",
+    "name": "Hirsch-Wellington",
+    "hook": "Karpfen? Truthahn? Heuer kommt der Hirsch im Mantel.",
+    "zeit": "1,5 Std",
+    "level": "Mittel",
+    "personen": 4,
+    "zutaten": [
+      "800 g Hirschrücken, ausgelöst und pariert",
+      "1 Rolle Blätterteig (ca. 275 g, Kühlregal)",
+      "400 g Champignons, 2 Schalotten, Thymian",
+      "8 Scheiben Rohschinken",
+      "1 Ei zum Bestreichen",
+      "Salz, Pfeffer, Öl, 1 EL Butter"
+    ],
+    "schritte": [
+      "Rücken salzen, pfeffern, rundum 2 Minuten scharf anbraten, auskühlen lassen.",
+      "Pilze und Schalotten sehr fein hacken, mit Butter und Thymian trocken braten, bis keine Flüssigkeit mehr da ist, auskühlen.",
+      "Schinken überlappend auf Frischhaltefolie legen, Pilzmasse drauf, Fleisch einrollen, 20 Minuten kalt stellen. Dann in Blätterteig wickeln, mit Ei bestreichen.",
+      "Bei 200 °C ca. 25 Minuten backen, bis die Kerntemperatur 54–56 °C erreicht. 10 Minuten rasten lassen, dann aufschneiden."
+    ],
+    "tipp": "Hirschrücken rechtzeitig beim Jäger oder Wildhändler vorbestellen, vor Weihnachten ist er schnell weg. Tiefgekühlt geht auch: 2 Tage langsam im Kühlschrank auftauen.",
+    "dauer_iso": "PT1H30M"
+  }
+]
