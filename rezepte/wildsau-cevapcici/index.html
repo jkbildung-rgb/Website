@@ -42,7 +42,7 @@ img{max-width:100%;display:block}
 h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
 .w{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
 nav{position:sticky;top:0;z-index:5;background:var(--spruce);color:#fff}
-nav .w{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding-block:12px}
+nav .w{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding-block:12px}
 nav .logo{font-family:Anton,Impact,sans-serif;font-size:22px;text-decoration:none;margin-right:auto}
 nav .logo span{color:var(--orange)}
 nav .links{display:flex;gap:18px}
@@ -62,6 +62,13 @@ h1{font-size:clamp(42px,6vw,72px)}
 .meta div{border:1px solid var(--line);border-radius:6px;padding:10px 16px;min-width:7.5em}
 .meta small{display:block;font-size:13px;color:var(--soft)}
 .meta b{font-size:18px;white-space:nowrap}
+.hd.nf{background:var(--c);color:#fff;margin-bottom:40px}
+.hd.nf .crumb,.hd.nf .crumb a{color:#fff;opacity:.85}
+.hd.nf .top{grid-template-columns:minmax(0,1fr);padding-block:12px 44px}
+.hd.nf .tag{background:#fff;color:#111a15}
+.hd.nf .hook{color:#fff;opacity:.92;max-width:60ch}
+.hd.nf .meta div{border-color:rgba(255,255,255,.4)}
+.hd.nf .meta small{color:#fff;opacity:.8}
 .body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px 56px;align-items:start;padding-block:8px 56px}
 .zut{background:var(--tint);border-radius:6px;padding:24px}
 @media(min-width:861px){.zut{position:sticky;top:84px}}
@@ -85,16 +92,15 @@ h2{font-size:32px;margin-bottom:14px}
 .rc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .15s ease}
 .rc[hidden]{display:none}
 .rc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
-.rc .ph{position:relative;aspect-ratio:4/3;background:var(--c);display:flex;align-items:flex-end;padding:18px 20px;overflow:hidden}
-.rc .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.rc .ph .ini{font-family:Anton,Impact,sans-serif;font-size:clamp(64px,8vw,104px);line-height:.9;color:#fff;opacity:.22;text-transform:uppercase;margin:0 0 -10px -4px}
-.rc .ph .tag{position:absolute;top:14px;left:14px;background:#fff;color:#111a15;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;z-index:1}
-.rc .tx{padding:16px 20px 20px;display:grid;gap:6px;flex:1}
-.rc h3{font-size:26px}
-.rc p{margin:0;color:var(--soft);font-size:15.5px}
-.rc .mt{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--soft)}
+.rc .ph{aspect-ratio:4/3;overflow:hidden;background:var(--c)}
+.rc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.rc .lab{background:var(--c);color:#fff;padding:18px 20px 16px}
+.rc .lab small{display:block;font-weight:700;opacity:.9;margin-bottom:4px;font-size:13px}
+.rc .lab h3{font-size:30px}
+.rc .lab p{margin:8px 0 0;font-size:15px;color:#fff;opacity:.92}
+.rc .mt{display:flex;flex-wrap:wrap;gap:6px 16px;padding:14px 20px 18px;font-size:14px;color:var(--soft);font-weight:500;margin-top:auto}
 .rc .mt b{color:var(--ink);white-space:nowrap}
-.rc .go{color:var(--orange);font-weight:700}
+.rc .go{color:var(--orange);font-weight:700;margin-left:auto}
 @media(prefers-reduced-motion:reduce){.rc{transition:none}.rc:hover{transform:none}}
 .cta{background:var(--spruce);color:#fff;padding-block:44px}
 .cta .w{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
@@ -117,9 +123,10 @@ footer a{color:#b8c7be}
 </div></nav>
 
 <main style="--c:#3d4f1c">
+  <header class="hd nf">
   <div class="w crumb"><a href="/#rezepte">Alle Rezepte</a> › Wildschwein</div>
   <div class="w top">
-    <div class="ph"><span class="ini">Wildsau-Ćevapčići</span></div>
+    
     <div>
       <span class="tag">Wildschwein</span>
       <h1>Wildsau-Ćevapčići</h1>
@@ -131,6 +138,7 @@ footer a{color:#b8c7be}
       </div>
     </div>
   </div>
+  </header>
   <div class="w body">
     <section class="zut" aria-labelledby="h-zut">
       <h2 id="h-zut">Du brauchst</h2>
@@ -149,20 +157,14 @@ footer a{color:#b8c7be}
 <section class="more" aria-labelledby="h-more"><div class="w">
   <h2 id="h-more">Noch mehr Wild</h2>
   <div class="grid"><a class="rc" href="/rezepte/hirsch-wellington/" data-art="Hirsch" style="--c:#6b1d2a">
-      <div class="ph"><span class="tag">Hirsch</span><span class="ini" aria-hidden="true">Hirsch</span></div>
-      <div class="tx"><h3>Hirsch-Wellington</h3><p>Karpfen? Truthahn? Heuer kommt der Hirsch im Mantel.</p>
-        <div class="mt"><span>Zeit <b>1,5 Std</b></span><span>Level <b>Mittel</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Hirsch</small><h3>Hirsch-Wellington</h3><p>Karpfen? Truthahn? Heuer kommt der Hirsch im Mantel.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>1,5 Std</b></span><span class="go">Zum Rezept →</span></div>
     </a><a class="rc" href="/rezepte/hirsch-chili/" data-art="Hirsch" style="--c:#8c1c24">
-      <div class="ph"><span class="tag">Hirsch</span><span class="ini" aria-hidden="true">Hirsch</span></div>
-      <div class="tx"><h3>Hirsch-Chili</h3><p>Chili con Carne war gestern. Ab heute: con Hirsch.</p>
-        <div class="mt"><span>Zeit <b>60 Min</b></span><span>Level <b>Einfach</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Hirsch</small><h3>Hirsch-Chili</h3><p>Chili con Carne war gestern. Ab heute: con Hirsch.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>60 Min</b></span><span class="go">Zum Rezept →</span></div>
     </a><a class="rc" href="/rezepte/reh-burger/" data-art="Reh" style="--c:#c2410c">
-      <div class="ph"><span class="tag">Reh</span><span class="ini" aria-hidden="true">Reh</span></div>
-      <div class="tx"><h3>Reh-Burger</h3><p>Rindfleisch-Burger? Schmeckt neben dem hier nach Karton.</p>
-        <div class="mt"><span>Zeit <b>30 Min</b></span><span>Level <b>Einfach</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Reh</small><h3>Reh-Burger</h3><p>Rindfleisch-Burger? Schmeckt neben dem hier nach Karton.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>30 Min</b></span><span class="go">Zum Rezept →</span></div>
     </a></div>
 </div></section>
 

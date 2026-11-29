@@ -44,7 +44,7 @@ h3{font-size:26px}
 .band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .lead{font-size:17px;max-width:62ch;color:var(--soft);margin:12px 0 0}
-nav{position:sticky;top:0;z-index:5;background:var(--spruce);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px,calc((100% - 1240px)/2))}
+nav{position:sticky;top:0;z-index:5;background:var(--spruce);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
 nav .logo{font-family:Anton,Impact,sans-serif;font-size:22px;text-decoration:none;margin-right:auto}
 nav .logo span{color:var(--orange)}
 nav .links{display:flex;flex-wrap:wrap;gap:4px 18px}
@@ -52,6 +52,7 @@ nav .links a{text-decoration:none;font-weight:500;padding:8px 0;opacity:.9}
 nav .links a:hover{opacity:1;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:5px}
 .hero{background:var(--spruce);color:#fff}
 .hero .band{padding-bottom:28px}
+@media(min-width:900px){.hero .wrap{padding-inline:max(5vw,16px)}}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
 .hero h1{font-size:clamp(52px,9vw,112px);line-height:.95}
 .hero h1 em{font-style:normal;color:var(--orange)}
@@ -61,7 +62,7 @@ nav .links a:hover{opacity:1;text-decoration:underline;text-decoration-color:var
 .btn.ghost{background:transparent;color:#fff}
 .btn:hover{filter:brightness(1.08)}
 .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.scene{display:block;width:100%;height:clamp(260px,38vw,460px)}
+.scene{display:block;width:100%;height:clamp(260px,38.4vw,760px)}
 .ticker{background:var(--orange);color:#140800;font-weight:700;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:center;padding:14px max(5vw,16px);font-size:17px}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:28px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -143,16 +144,15 @@ footer b{color:#fff}
 .rc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .15s ease}
 .rc[hidden]{display:none}
 .rc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
-.rc .ph{position:relative;aspect-ratio:4/3;background:var(--c);display:flex;align-items:flex-end;padding:18px 20px;overflow:hidden}
-.rc .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.rc .ph .ini{font-family:Anton,Impact,sans-serif;font-size:clamp(64px,8vw,104px);line-height:.9;color:#fff;opacity:.22;text-transform:uppercase;margin:0 0 -10px -4px}
-.rc .ph .tag{position:absolute;top:14px;left:14px;background:#fff;color:#111a15;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;z-index:1}
-.rc .tx{padding:16px 20px 20px;display:grid;gap:6px;flex:1}
-.rc h3{font-size:26px}
-.rc p{margin:0;color:var(--soft);font-size:15.5px}
-.rc .mt{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--soft)}
+.rc .ph{aspect-ratio:4/3;overflow:hidden;background:var(--c)}
+.rc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.rc .lab{background:var(--c);color:#fff;padding:18px 20px 16px}
+.rc .lab small{display:block;font-weight:700;opacity:.9;margin-bottom:4px;font-size:13px}
+.rc .lab h3{font-size:30px}
+.rc .lab p{margin:8px 0 0;font-size:15px;color:#fff;opacity:.92}
+.rc .mt{display:flex;flex-wrap:wrap;gap:6px 16px;padding:14px 20px 18px;font-size:14px;color:var(--soft);font-weight:500;margin-top:auto}
 .rc .mt b{color:var(--ink);white-space:nowrap}
-.rc .go{color:var(--orange);font-weight:700}
+.rc .go{color:var(--orange);font-weight:700;margin-left:auto}
 @media(prefers-reduced-motion:reduce){.rc{transition:none}.rc:hover{transform:none}}
 @keyframes rise{from{transform:translateY(40px)}to{transform:translateY(0)}}
 </style>
@@ -231,46 +231,32 @@ footer b{color:#fff}
     <div class="grid" id="cards">
 <!--REZEPTE-START-->
 <a class="rc" href="/rezepte/hirsch-chili/" data-art="Hirsch" style="--c:#8c1c24">
-      <div class="ph"><span class="tag">Hirsch</span><span class="ini" aria-hidden="true">Hirsch</span></div>
-      <div class="tx"><h3>Hirsch-Chili</h3><p>Chili con Carne war gestern. Ab heute: con Hirsch.</p>
-        <div class="mt"><span>Zeit <b>60 Min</b></span><span>Level <b>Einfach</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Hirsch</small><h3>Hirsch-Chili</h3><p>Chili con Carne war gestern. Ab heute: con Hirsch.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>60 Min</b></span><span class="go">Zum Rezept →</span></div>
     </a>
 <a class="rc" href="/rezepte/reh-burger/" data-art="Reh" style="--c:#c2410c">
-      <div class="ph"><span class="tag">Reh</span><span class="ini" aria-hidden="true">Reh</span></div>
-      <div class="tx"><h3>Reh-Burger</h3><p>Rindfleisch-Burger? Schmeckt neben dem hier nach Karton.</p>
-        <div class="mt"><span>Zeit <b>30 Min</b></span><span>Level <b>Einfach</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Reh</small><h3>Reh-Burger</h3><p>Rindfleisch-Burger? Schmeckt neben dem hier nach Karton.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>30 Min</b></span><span class="go">Zum Rezept →</span></div>
     </a>
 <a class="rc" href="/rezepte/wildschwein-tacos/" data-art="Wildschwein" style="--c:#0e2a1e">
-      <div class="ph"><span class="tag">Wildschwein</span><span class="ini" aria-hidden="true">Wildschwein</span></div>
-      <div class="tx"><h3>Wildschwein-Tacos</h3><p>Pulled Pork kann jeder. Pulled Wildsau ist Oberliga.</p>
-        <div class="mt"><span>Zeit <b>3 Std</b></span><span>Level <b>Mittel</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Wildschwein</small><h3>Wildschwein-Tacos</h3><p>Pulled Pork kann jeder. Pulled Wildsau ist Oberliga.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>3 Std</b></span><span class="go">Zum Rezept →</span></div>
     </a>
 <a class="rc" href="/rezepte/wild-ragu-pappardelle/" data-art="Hirsch" style="--c:#5b2a1a">
-      <div class="ph"><span class="tag">Hirsch</span><span class="ini" aria-hidden="true">Hirsch</span></div>
-      <div class="tx"><h3>Wild-Ragù Pappardelle</h3><p>Bolognese-Fans, haltet euch fest.</p>
-        <div class="mt"><span>Zeit <b>2,5 Std</b></span><span>Level <b>Mittel</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Hirsch</small><h3>Wild-Ragù Pappardelle</h3><p>Bolognese-Fans, haltet euch fest.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>2,5 Std</b></span><span class="go">Zum Rezept →</span></div>
     </a>
 <a class="rc" href="/rezepte/reh-bowl/" data-art="Reh" style="--c:#a1520f">
-      <div class="ph"><span class="tag">Reh</span><span class="ini" aria-hidden="true">Reh</span></div>
-      <div class="tx"><h3>Reh-Bowl mit Kren-Joghurt</h3><p>Bowls sind langweilig? Nicht mit rosa Rehrücken.</p>
-        <div class="mt"><span>Zeit <b>35 Min</b></span><span>Level <b>Einfach</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Reh</small><h3>Reh-Bowl mit Kren-Joghurt</h3><p>Bowls sind langweilig? Nicht mit rosa Rehrücken.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>35 Min</b></span><span class="go">Zum Rezept →</span></div>
     </a>
 <a class="rc" href="/rezepte/wildsau-cevapcici/" data-art="Wildschwein" style="--c:#3d4f1c">
-      <div class="ph"><span class="tag">Wildschwein</span><span class="ini" aria-hidden="true">Wildschwein</span></div>
-      <div class="tx"><h3>Wildsau-Ćevapčići</h3><p>Balkan-Grill meets Weinviertler Wald.</p>
-        <div class="mt"><span>Zeit <b>40 Min</b></span><span>Level <b>Einfach</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Wildschwein</small><h3>Wildsau-Ćevapčići</h3><p>Balkan-Grill meets Weinviertler Wald.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>40 Min</b></span><span class="go">Zum Rezept →</span></div>
     </a>
 <a class="rc" href="/rezepte/hirsch-wellington/" data-art="Hirsch" style="--c:#6b1d2a">
-      <div class="ph"><span class="tag">Hirsch</span><span class="ini" aria-hidden="true">Hirsch</span></div>
-      <div class="tx"><h3>Hirsch-Wellington</h3><p>Karpfen? Truthahn? Heuer kommt der Hirsch im Mantel.</p>
-        <div class="mt"><span>Zeit <b>1,5 Std</b></span><span>Level <b>Mittel</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      <div class="lab"><small>Hirsch</small><h3>Hirsch-Wellington</h3><p>Karpfen? Truthahn? Heuer kommt der Hirsch im Mantel.</p></div>
+      <div class="mt"><span>Für <b>4 Personen</b></span><span>Zeit <b>1,5 Std</b></span><span class="go">Zum Rezept →</span></div>
     </a>
 <!--REZEPTE-ENDE-->
     </div>

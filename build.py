@@ -47,13 +47,10 @@ def hinweise(r):
 
 def karte(r, h="h3"):
     bild = foto(r["slug"])
-    img = f'<img src="{bild}" alt="{E(r["name"])}" loading="lazy" width="1600" height="1200">' if bild else ""
-    ini = "" if bild else f'<span class="ini" aria-hidden="true">{E(r["art"])}</span>'
+    ph = f'<div class="ph"><img src="{bild}" alt="{E(r["name"])}" loading="lazy" width="1600" height="1200"></div>' if bild else ""
     return f'''<a class="rc" href="/rezepte/{r["slug"]}/" data-art="{E(r["art"])}" style="--c:{r["farbe"]}">
-      <div class="ph"><span class="tag">{E(r["art"])}</span>{img}{ini}</div>
-      <div class="tx"><{h}>{E(r["name"])}</{h}><p>{E(r["hook"])}</p>
-        <div class="mt"><span>Zeit <b>{E(r["zeit"])}</b></span><span>Level <b>{E(r["level"])}</b></span><span class="go">Zum Rezept →</span></div>
-      </div>
+      {ph}<div class="lab"><small>{E(r["art"])}</small><{h}>{E(r["name"])}</{h}><p>{E(r["hook"])}</p></div>
+      <div class="mt"><span>Für <b>{r["personen"]} Personen</b></span><span>Zeit <b>{E(r["zeit"])}</b></span><span class="go">Zum Rezept →</span></div>
     </a>'''
 
 
@@ -113,7 +110,7 @@ img{{max-width:100%;display:block}}
 h1,h2,h3{{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}}
 .w{{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}}
 nav{{position:sticky;top:0;z-index:5;background:var(--spruce);color:#fff}}
-nav .w{{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding-block:12px}}
+nav .w{{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding-block:12px}}
 nav .logo{{font-family:Anton,Impact,sans-serif;font-size:22px;text-decoration:none;margin-right:auto}}
 nav .logo span{{color:var(--orange)}}
 nav .links{{display:flex;gap:18px}}
@@ -133,6 +130,13 @@ h1{{font-size:clamp(42px,6vw,72px)}}
 .meta div{{border:1px solid var(--line);border-radius:6px;padding:10px 16px;min-width:7.5em}}
 .meta small{{display:block;font-size:13px;color:var(--soft)}}
 .meta b{{font-size:18px;white-space:nowrap}}
+.hd.nf{{background:var(--c);color:#fff;margin-bottom:40px}}
+.hd.nf .crumb,.hd.nf .crumb a{{color:#fff;opacity:.85}}
+.hd.nf .top{{grid-template-columns:minmax(0,1fr);padding-block:12px 44px}}
+.hd.nf .tag{{background:#fff;color:#111a15}}
+.hd.nf .hook{{color:#fff;opacity:.92;max-width:60ch}}
+.hd.nf .meta div{{border-color:rgba(255,255,255,.4)}}
+.hd.nf .meta small{{color:#fff;opacity:.8}}
 .body{{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px 56px;align-items:start;padding-block:8px 56px}}
 .zut{{background:var(--tint);border-radius:6px;padding:24px}}
 @media(min-width:861px){{.zut{{position:sticky;top:84px}}}}
@@ -175,9 +179,10 @@ footer a{{color:#b8c7be}}
 </div></nav>
 
 <main style="--c:{farbe}">
+  <header class="hd{nf}">
   <div class="w crumb"><a href="/#rezepte">Alle Rezepte</a> › {art}</div>
   <div class="w top">
-    <div class="ph">{img}{ini}</div>
+    {phdiv}
     <div>
       <span class="tag">{art}</span>
       <h1>{name}</h1>
@@ -189,6 +194,7 @@ footer a{{color:#b8c7be}}
       </div>
     </div>
   </div>
+  </header>
   <div class="w body">
     <section class="zut" aria-labelledby="h-zut">
       <h2 id="h-zut">Du brauchst</h2>
@@ -239,8 +245,8 @@ def main():
             url=url, ogimg=SITE + (bild or "/og.png"), ld=jsonld(r, bild), fonts=fonts, rccss=rccss,
             farbe=r["farbe"], art=E(r["art"]), hook=E(r["hook"]), personen=r["personen"],
             zeit=E(r["zeit"]), level=E(r["level"]), tipp=E(r["tipp"]), warn=warn,
-            img=f'<img src="{bild}" alt="{E(r["name"])}" width="1600" height="1200">' if bild else "",
-            ini="" if bild else f'<span class="ini">{E(r["name"])}</span>',
+            phdiv=f'<div class="ph"><img src="{bild}" alt="{E(r["name"])}" width="1600" height="1200"></div>' if bild else "",
+            nf="" if bild else " nf",
             zutaten="".join(f'<li><label><input type="checkbox"><span>{E(z)}</span></label></li>' for z in r["zutaten"]),
             schritte="".join(f"<li><p>{E(s)}</p></li>" for s in r["schritte"]),
             mehr="".join(karte(a) for a in andere),
